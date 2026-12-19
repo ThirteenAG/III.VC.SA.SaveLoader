@@ -5,7 +5,7 @@ Loads the most recent save (or a chosen slot, or a new game) when the game start
 
 ----
 ## Installation
-1. [ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases) is required. If you don't have it, install [Widescreen Fix](https://thirteenag.github.io/wfp#gta), ASI Loader comes with it.
+1. [ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases) is required. If you don't have it, install the game's Fusion Fix ([GTA III](https://fusionfix.io/games/gta3/) · [Vice City](https://fusionfix.io/games/gtavc/) · [San Andreas](https://fusionfix.io/games/gtasa/)), ASI Loader comes with it.
 2. Unpack **III.VC.SA.SaveLoader.asi** into the **scripts** folder, or the [modloader](https://github.com/thelink2012/modloader/releases) folder.
 3. Start the game. **III.VC.SA.SaveLoader.cfg** is created next to the plugin with the default settings.
 
@@ -19,7 +19,7 @@ FusionFixHub installs the plugin as an extra of the GTA III, Vice City and San A
 
 ----
 ## Settings
-Settings are stored next to the plugin in **III.VC.SA.SaveLoader.cfg** and can be changed there or in FusionFixHub. They apply at the next start of the game.
+Settings are stored next to the plugin in **III.VC.SA.SaveLoader.cfg** and can be changed there, on [fusionfix.io](https://fusionfix.io) or in FusionFixHub. They apply at the next start of the game.
 
 | Setting | Values | Default |
 |---|---|---|
